@@ -1,0 +1,26 @@
+# --- Unrelated heavy projects living in this folder: never commit them ---
+/apk/
+/g-src/
+/jvapnserver/
+/panal-x/
+/KM_MEDIA_CENTOS_SETUP/
+/KM_MEDIA_CENTOS_SETUP.zip
+/seperate-setup/
+
+# --- Build artifacts / deps ---
+**/build/
+**/.dart_tool/
+**/.gradle/
+**/.idea/
+**/node_modules/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+*.iml
+
+# --- Binaries (share via GitHub Releases instead) ---
+*.apk
+*.aab
+
+# --- OS ---
+.DS_Store
+Thumbs.db
